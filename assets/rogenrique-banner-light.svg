@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 230" width="960" height="230" role="img" aria-labelledby="title desc">
+  <title id="title">Rogenrique Melo — Governança de IA, Dados e Infraestrutura Crítica</title>
+  <desc id="desc">Banner em tema claro de Rogenrique Melo: Fundador da RKDL Tecnologia e IA, Professor de IA Generativa e Pós-graduado em Governança de TI e Ciência de Dados.</desc>
+  <rect width="960" height="230" rx="16" fill="#f6f8fa" stroke="#d0d7de" stroke-width="2"/>
+  <circle cx="860" cy="45" r="115" fill="#059669" fill-opacity="0.08"/>
+  <circle cx="750" cy="195" r="95" fill="#2563eb" fill-opacity="0.08"/>
+  <rect x="48" y="42" width="10" height="46" rx="5" fill="#059669"/>
+  <text x="72" y="77" fill="#1f2328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="800">Rogenrique Melo</text>
+  <text x="48" y="122" fill="#1f2328" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="18" font-weight="600">Governança de IA, Processos e Dados · Professor de IA Generativa</text>
+  <text x="48" y="154" fill="#57606a" font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="15">Fundador RKDL Tecnologia e IA · Pós em Governança de TI &amp; Ciência de Dados · Fortaleza, CE</text>
+  <text x="48" y="192" fill="#065f46" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" font-weight="600">AI Governance · Data Analytics · Next.js · Python · PostgreSQL · n8n · Infraestrutura Crítica</text>
+</svg>
